@@ -156,6 +156,11 @@
     header h1{font-size:22px}
     .quote .total{font-size:18px}
   }
+
+  .samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin:8px 0}
+  .samples figure{margin:0;background:#FFFDF8;border:1px solid #E0D6C4;border-radius:12px;padding:10px}
+  .samples video{width:100%;height:auto;border-radius:8px;display:block;background:#0F3D2E}
+  .samples figcaption{font-size:13px;color:#5C615C;margin-top:8px;line-height:1.5}
 </style>
 <!-- og -->
 <meta property="og:type" content="website">
@@ -410,7 +415,29 @@
   <p class="fine" id="status">الطلب بيوصل الاستوديو على طول، وفيه كل اللي كتبته هنا.</p>
   </div>
 
-  <footer>
+  <h2>نماذج حسب المجال</h2>
+<div class="samples">
+  <figure>
+    <video preload="metadata" controls playsinline poster="https://kadrstudio-video.github.io/files/gallery/kadr-teaser-20s.jpg">
+      <source src="https://kadrstudio-video.github.io/files/gallery/kadr-teaser-20s.mp4" type="video/mp4">
+    </video>
+    <figcaption>عيادة أسنان — تيزر ٢٠ ثانية، فويس أوفر عربي وكابشن محروق.</figcaption>
+  </figure>
+  <figure>
+    <video preload="metadata" controls playsinline poster="https://kadrstudio-video.github.io/en/samples/poster-gym.jpg">
+      <source src="https://kadrstudio-video.github.io/en/samples/gym.mp4" type="video/mp4">
+    </video>
+    <figcaption>جيم — ريل ١٣ ثانية، فويس أوفر إنجليزي وكابشن محروق.</figcaption>
+  </figure>
+  <figure>
+    <video preload="metadata" controls playsinline poster="https://kadrstudio-video.github.io/en/samples/poster-salon.jpg">
+      <source src="https://kadrstudio-video.github.io/en/samples/salon.mp4" type="video/mp4">
+    </video>
+    <figcaption>صالون — ريل ١٤ ثانية، فويس أوفر إنجليزي وكابشن محروق.</figcaption>
+  </figure>
+</div>
+
+<footer>
     استوديو كادر — فيديو قصير لعيادات الأسنان والجلدية<br>
     <a href="https://www.youtube.com/@kadrstudioeg" target="_blank" rel="noopener">يوتيوب</a>
     &nbsp;·&nbsp;

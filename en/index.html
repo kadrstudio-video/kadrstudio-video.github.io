@@ -36,6 +36,11 @@
   footer a{color:var(--green);text-decoration:none}
   .price{font-size:20px;font-weight:700;color:var(--green)}
   .small{font-size:14px;color:var(--muted)}
+  .samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin:6px 0 8px}
+  .samples figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px}
+  .samples video{width:100%;height:auto;border-radius:8px;display:block;background:#0F3D2E}
+  .samples figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.45}
+
 </style>
 </head>
 <body>
@@ -78,6 +83,28 @@
   <li><a href="https://kadrstudio-video.github.io/gallery/">Full gallery</a> — 24 videos with a line under each one saying what it is.</li>
   <li><a href="https://kadrstudio-video.github.io/files/gallery/kadr-teaser-20s.mp4">20-second teaser</a> (Arabic voiceover, captions burned in).</li>
 </ul>
+
+<h2>Samples by sector</h2>
+<div class="samples">
+  <figure>
+    <video preload="metadata" controls playsinline poster="https://kadrstudio-video.github.io/files/gallery/kadr-teaser-20s.jpg">
+      <source src="https://kadrstudio-video.github.io/files/gallery/kadr-teaser-20s.mp4" type="video/mp4">
+    </video>
+    <figcaption>Dental clinic — 20-second teaser. Arabic voiceover, captions burned in.</figcaption>
+  </figure>
+  <figure>
+    <video preload="metadata" controls playsinline poster="https://kadrstudio-video.github.io/en/samples/poster-gym.jpg">
+      <source src="https://kadrstudio-video.github.io/en/samples/gym.mp4" type="video/mp4">
+    </video>
+    <figcaption>Gym — 13-second reel. English voiceover, captions burned in.</figcaption>
+  </figure>
+  <figure>
+    <video preload="metadata" controls playsinline poster="https://kadrstudio-video.github.io/en/samples/poster-salon.jpg">
+      <source src="https://kadrstudio-video.github.io/en/samples/salon.mp4" type="video/mp4">
+    </video>
+    <figcaption>Salon — 14-second reel. English voiceover, captions burned in.</figcaption>
+  </figure>
+</div>
 
 <h2>How it works</h2>
 <ol>
