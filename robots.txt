@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kadrstudio-video.pages.dev/sitemap.xml
+Sitemap: https://kadrstudio-video.github.io/sitemap.xml
