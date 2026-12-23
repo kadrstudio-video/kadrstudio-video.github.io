@@ -1,0 +1,7 @@
+The gallery now expects the teaser as its first video:
+
+  files/gallery/kadr-teaser-20s.mp4     <- the 20-second teaser (not in this tree)
+  files/gallery/kadr-teaser-20s.jpg     <- its poster frame (generate with: ffmpeg -i kadr-teaser-20s.mp4 -frames:v 1 -q:v 3 kadr-teaser-20s.jpg)
+
+Both files must be present before deploying, or the first item in the gallery
+renders as a broken player. The deploy kit's verifier checks for the mp4.

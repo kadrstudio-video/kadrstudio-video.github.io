@@ -1,0 +1,32 @@
+Media files referenced by the site but NOT included in this archive.
+
+These 24 MP4s are unchanged from the live deployment (29 MB total). They are left out
+because of size, not because they changed. Before a direct-upload deploy, make sure they
+are present in the tree at these paths (copy them from the current deployment, or they are
+already in the repo for a git-backed deploy). Deploying this archive as-is would remove them
+and break the gallery.
+
+   784482  /files/gallery/crown-sample-v3-6a937463.mp4
+   650327  /files/gallery/d1-filming-phone-b75468af.mp4
+   721929  /files/gallery/d2-pro-look-b68907e4.mp4
+   645696  /files/gallery/d3-monthly-topics-a3b16872.mp4
+   759840  /files/gallery/d4-dead-video-618db0ba.mp4
+   703649  /files/gallery/d5-first-seconds-11f2a804.mp4
+  1042640  /files/gallery/f1-eight-ideas-5644cbb6.mp4
+   934464  /files/gallery/f2-week-output-f80b5e4d.mp4
+   746571  /files/gallery/f3-grid-order-988b0c0b.mp4
+   760426  /files/gallery/owner1-patient-video-6ccc06a2.mp4
+   768656  /files/gallery/owner2-first-three-73e1337a.mp4
+   720783  /files/gallery/owner3-twenty-minutes-8c747692.mp4
+   607045  /files/gallery/owner4-two-weeks-67cbf497.mp4
+   614353  /files/gallery/owner5-three-questions-21610e86.mp4
+  3651239  /files/gallery/reel-kadr-v1-731b3622.mp4
+  3565720  /files/gallery/reel-kadr-v2-cf0f0c7c.mp4
+  1457012  /files/gallery/story-aligners-v3-37912f21.mp4
+  1844041  /files/gallery/story-rootcanal-v1-a8a522a1.mp4
+   876079  /files/gallery/t2-wisdom-impacted-e3b406ae.mp4
+   641865  /files/gallery/t3-implant-nosurgery-0f9e9d52.mp4
+   961811  /files/gallery/t5-kids-ortho-6fdb7279.mp4
+   721754  /files/gallery/t6-whitening-home-clinic-25324318.mp4
+   823720  /files/gallery/t9-gum-calculus-5401759f.mp4
+  3408427  /files/reel-kadr.mp4
