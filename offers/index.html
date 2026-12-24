@@ -213,7 +213,9 @@
   var left = end - Date.now();
   if(left <= 0){ el.textContent = 'العرض خلص.'; return; }
   var h = Math.floor(left/3600000), m = Math.floor(left%3600000/60000);
-  el.textContent = 'باقي ' + h + ' ساعة و' + m + ' دقيقة.';
+  var A='٠١٢٣٤٥٦٧٨٩';
+  var toAr=function(n){return String(n).replace(/[0-9]/g,function(d){return A[+d];});};
+  el.textContent = 'باقي ' + toAr(h) + ' ساعة و' + toAr(m) + ' دقيقة.';
  }
  tick(); setInterval(tick, 60000);
 
