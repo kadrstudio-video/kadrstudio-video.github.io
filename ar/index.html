@@ -290,7 +290,7 @@
  <div class="pack">
  <p class="name">٨ ريلز في الشهر</p>
  <p class="price">٢٥٠ <span>جنيه / شهر</span></p>
- <p class="perreel" style="margin:4px 0 0;font-size:14px;color:#5b5b5b">الريل الواحد: ٢٥٠ جنيه</p>
+ <p class="perreel" style="margin:4px 0 0;font-size:14px;color:#5b5b5b">الريل الواحد جوه الباقة: ٣١٫٢٥ جنيه</p>
  <ul>
  <li>٨ ريلز جاهزة للنشر</li>
  <li>سكريبت وموافقة قبل التنفيذ</li>
@@ -299,8 +299,8 @@
  </div>
  <div class="pack">
  <p class="name">١٦ ريل في الشهر</p>
- <p class="price">٩٠٠ <span>جنيه / شهر</span></p>
- <p class="perreel" style="margin:4px 0 0;font-size:14px;color:#5b5b5b">الريل الواحد: ٥٠٠ جنيه</p>
+ <p class="price">٥٠٠ <span>جنيه / شهر</span></p>
+ <p class="perreel" style="margin:4px 0 0;font-size:14px;color:#5b5b5b">الريل الواحد جوه الباقة: ٣١٫٢٥ جنيه</p>
  <ul>
  <li>١٦ ريل</li>
  <li>كالندر نشر شهري</li>
@@ -309,8 +309,8 @@
  </div>
  <div class="pack">
  <p class="name">٢٤ ريل في الشهر</p>
- <p class="price">١٢٠٠ <span>جنيه / شهر</span></p>
- <p class="perreel" style="margin:4px 0 0;font-size:14px;color:#5b5b5b">الريل الواحد: ٧٥٠ جنيه</p>
+ <p class="price">٧٥٠ <span>جنيه / شهر</span></p>
+ <p class="perreel" style="margin:4px 0 0;font-size:14px;color:#5b5b5b">الريل الواحد جوه الباقة: ٣١٫٢٥ جنيه</p>
  <ul>
  <li>٢٤ ريل</li>
  <li>كالندر نشر شهري</li>
@@ -319,7 +319,7 @@
  </div>
  
  </div>
- <p style="margin-top:16px;font-size:15px;color:var(--muted)">وقبل أي اشتراك: <a href="/assessment" style="color:#0F3D2E">تقييم سريع لحسابك من ١٠٠</a> · <a href="#intake" style="color:#0F3D2E">قراءة مجانية لحسابك من ٣٠</a> · تقرير تشخيص بـ٩٠٠ جنيه مرة واحدة — <a href="/files/kadr-sample-reading-ar-cf9f38c7.pdf" style="color:#0F3D2E">شوف نموذج للقراءة</a>.</p>
+ <p style="margin-top:16px;font-size:15px;color:var(--muted)">وقبل أي اشتراك: <a href="/assessment" style="color:#0F3D2E">تقييم سريع لحسابك من ١٠٠</a> · <a href="#intake" style="color:#0F3D2E">قراءة مجانية لحسابك من ٣٠</a> · تقرير تشخيص بـ١٥٠ جنيه مرة واحدة — <a href="/files/kadr-sample-reading-ar-cf9f38c7.pdf" style="color:#0F3D2E">شوف نموذج للقراءة</a>.</p>
  <p style="margin-top:10px;font-size:15px">كل السكريبتات ملتزمة بضوابط النقابة: مفيش وعود بنتائج، ولا ألفاظ تفضيلية، ولا عروض أسعار.</p>
  <div class="chans" style="justify-content:flex-start;margin-top:16px">
  <a href="https://www.youtube.com/@kadrstudioeg" target="_blank" rel="noopener">يوتيوب — شوف شغلنا</a>
@@ -464,12 +464,12 @@
  <div class="opts" id="budget">
  <label class="opt"><input type="radio" name="budget" value="٢٥٠ (باقة ٨ ريلز)"> ٢٥٠ (باقة ٨ ريلز)</label>
  <label class="opt"><input type="radio" name="budget" value="٥٠٠ (باقة ١٦ ريل)"> ٥٠٠ (باقة ١٦ ريل)</label>
- <label class="opt"><input type="radio" name="budget" value="أكتر من ٩٠٠"> أكتر من ٩٠٠</label>
+ <label class="opt"><input type="radio" name="budget" value="أكتر من ٧٥٠"> أكتر من ٧٥٠</label>
  <label class="opt"><input type="radio" name="budget" value="عايز أعرف السعر الأول"> عايز أعرف السعر الأول</label>
  </div>
 
  <label class="opt" style="margin-top:18px;border-radius:10px;padding:12px 14px">
- <input type="checkbox" id="diag"> عايزين تقرير تشخيص قبل الاشتراك (٩٠٠ جنيه مرة واحدة)
+ <input type="checkbox" id="diag"> عايزين تقرير تشخيص قبل الاشتراك (١٥٠ جنيه مرة واحدة)
  </label>
 
  <label for="email">إيميل التواصل <span class="req">*</span></label>
@@ -525,7 +525,7 @@
  var BACKUP_KEY = "8e7b6c0b-cb22-41d7-b661-85aa943d41b2";
  function backup(payload){ try{ var b={}; for(var k in payload){ if(k!=="apiKey") b[k]=payload[k]; } b.access_key=BACKUP_KEY; fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b),keepalive:true}).catch(function(){}); }catch(e){} }
  var PRICES = {8: 250, 16: 500, 24: 750};
- var DIAG = 900;
+ var DIAG = 150;
  var SINGLE = 75;
  var PROMO = 100;
 
