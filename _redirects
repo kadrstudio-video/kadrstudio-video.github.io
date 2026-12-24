@@ -1,0 +1,4 @@
+# Cloudflare Pages only. GitHub Pages ignores this file.
+# If the old kadrstudio-video.pages.dev project is ever connected to this repo,
+# every old URL there will 301 to the live site instead of serving the old prices.
+/* https://kadrstudio-video.github.io/:splat 301
