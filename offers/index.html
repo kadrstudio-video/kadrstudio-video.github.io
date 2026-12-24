@@ -24,6 +24,14 @@
  .num b{display:block;font-size:19px;color:var(--green);line-height:1.35}
  .num span{font-size:13px;color:var(--muted)}
  .offer{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px;margin-top:14px}
+
+ .offer{display:grid;grid-template-columns:1fr;gap:14px}
+ .offer .meta{min-width:0}
+ .offer .side{display:flex;flex-direction:column;gap:10px}
+ .offer .big{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0}
+ .offer .big s{white-space:nowrap;line-height:1.3}
+ .offer a.cta{margin-top:0;text-align:center}
+ @media(min-width:720px){.offer{grid-template-columns:1fr 290px;align-items:center;column-gap:26px}.offer .side{text-align:center;border-inline-start:1px solid var(--line);padding-inline-start:22px}.offer .tag{grid-column:1/-1}}
  .offer.hot{border:2px solid var(--green)}
  .offer .tag{display:inline-block;background:var(--green);color:#F7F2E7;font-size:12px;border-radius:999px;padding:3px 10px;margin-bottom:8px}
  .offer h2{margin:0 0 6px;font-size:19px;color:var(--green);line-height:1.4}
@@ -49,7 +57,7 @@
  footer .fnav b{display:block;color:var(--green);font-size:14px;margin-bottom:8px}
  footer a{color:var(--green);text-decoration:none;display:inline-block;margin:0 0 6px;margin-inline-end:14px}
  footer .copy{max-width:760px;margin:14px auto 0;font-size:13px}
- @media(max-width:520px){.nums{grid-template-columns:1fr 1fr}.work{grid-template-columns:1fr 1fr}.num b{font-size:17px}}
+ @media(max-width:520px){.nums{grid-template-columns:1fr}.work{grid-template-columns:1fr 1fr}.num b{font-size:18px}}
 </style>
 </head>
 <body>
@@ -68,68 +76,88 @@
  </div>
 
  <section class="offer hot">
-  <span class="tag">عرض آخر السنة</span>
-  <h2>٢٤ ريلز بـ٩٠٠ جنيه بدل ١٢٠٠</h2>
-  <p class="big">٩٠٠ جنيه <s>١٢٠٠ جنيه</s></p>
-  <ul>
+  <div class="meta">
+   <span class="tag">عرض آخر السنة</span>
+   <h2>٢٤ ريلز بـ٩٠٠ جنيه بدل ١٢٠٠</h2>
+   <ul>
    <li>٢٤ ريل في الشهر، جاهزين للنشر</li>
    <li>سكريبت، ومونتاج، وكابشن، ولوجو العيادة</li>
    <li>كالندر نشر شهري وتقرير أرقام</li>
   </ul>
-  <p class="when">العرض لحد ٣١ ديسمبر ٢٠٢٦.</p>
-  <a class="cta" href="#contact">خد العرض ده</a>
+   <p class="when">العرض لحد ٣١ ديسمبر ٢٠٢٦.</p>
+  </div>
+  <div class="side">
+   <p class="big">٩٠٠ جنيه <s>١٢٠٠ جنيه</s></p>
+   <a class="cta" href="#contact">خد العرض ده</a>
+  </div>
  </section>
 
  <section class="offer">
-  <span class="tag">٤٨ ساعة</span>
-  <h2>الشغل مجاني ٤٨ ساعة — أول ١٠ عملاء، ٣ فيديوهات لكل عميل</h2>
-  <p class="big">٣ فيديوهات مجانًا</p>
-  <ul>
+  <div class="meta">
+   <span class="tag">٤٨ ساعة</span>
+   <h2>الشغل مجاني ٤٨ ساعة — أول ١٠ عملاء، ٣ فيديوهات لكل عميل</h2>
+   <ul>
    <li>٣٠ فيديو بالكتير: ١٠ عملاء × ٣ فيديوهات</li>
    <li>نفس المستوى ونفس المدة اللي بنسلّمها في الباقات المدفوعة</li>
    <li>الشرط الوحيد: تسمح لنا نعرض الشغل في الجاليري</li>
   </ul>
-  <p class="when">يبدأ ٢٤ ديسمبر ٢٠٢٦، ٩ مساءً — وينتهي ٢٦ ديسمبر ٢٠٢٦، ٩ مساءً. <span id="cd">باقي: …</span></p>
-  <a class="cta" href="#contact">احجز الـ٣ فيديوهات</a>
+   <p class="when">يبدأ ٢٤ ديسمبر ٢٠٢٦، ٩ مساءً — وينتهي ٢٦ ديسمبر ٢٠٢٦، ٩ مساءً. <span id="cd">باقي: …</span></p>
+  </div>
+  <div class="side">
+   <p class="big">٣ فيديوهات مجانًا</p>
+   <a class="cta" href="#contact">احجز الـ٣ فيديوهات</a>
+  </div>
  </section>
 
  <section class="offer">
-  <span class="tag">إحالة</span>
-  <h2>جيب عميل بيدفع وخد ٣ ريلز مجانًا</h2>
-  <p class="big">٣ ريلز مجانًا</p>
-  <ul>
+  <div class="meta">
+   <span class="tag">إحالة</span>
+   <h2>جيب عميل بيدفع وخد ٣ ريلز مجانًا</h2>
+   <ul>
    <li>تبعتلنا اسم العيادة بعد موافقتها، إحنا بنكمل من هناك</li>
    <li>الـ٣ ريلز بتتحسب بعد ما العميل يدفع أول باقة</li>
    <li>مفيش حد أدنى لعدد الإحالات</li>
   </ul>
-  <p class="when">مفتوح لحد آخر ديسمبر ٢٠٢٦.</p>
-  <a class="cta" href="#contact">ابعتلنا الإحالة</a>
+   <p class="when">مفتوح لحد آخر ديسمبر ٢٠٢٦.</p>
+  </div>
+  <div class="side">
+   <p class="big">٣ ريلز مجانًا</p>
+   <a class="cta" href="#contact">ابعتلنا الإحالة</a>
+  </div>
  </section>
 
  <section class="offer">
-  <span class="tag">ضمان</span>
-  <h2>مش عاجبك الشغل — متدفعش</h2>
-  <p class="big">استرجاع كامل</p>
-  <ul>
+  <div class="meta">
+   <span class="tag">ضمان</span>
+   <h2>مش عاجبك الشغل — متدفعش</h2>
+   <ul>
    <li>بتشوف أول نسخة قبل أي التزام</li>
    <li>لو مش عاجبك، بنرجّع اللي دفعته كامل</li>
    <li>من غير أسئلة، ومن غير شروط مخفية</li>
   </ul>
-  <p class="when">الضمان ده على أي باقة، مش على عرض واحد.</p>
-  <a class="cta" href="#contact">ابدأ من غير مخاطرة</a>
+   <p class="when">الضمان ده على أي باقة، مش على عرض واحد.</p>
+  </div>
+  <div class="side">
+   <p class="big">استرجاع كامل</p>
+   <a class="cta" href="#contact">ابدأ من غير مخاطرة</a>
+  </div>
  </section>
 
  <section class="offer">
-  <span class="tag">باكدج</span>
-  <h2>باكدج ٨ ريلز بـ٥٠٠ جنيه</h2>
-  <p class="big">٥٠٠ جنيه <s>٨ × ٧٥ = ٦٠٠</s></p>
-  <ul>
+  <div class="meta">
+   <span class="tag">باكدج</span>
+   <h2>باكدج ٨ ريلز بـ٥٠٠ جنيه</h2>
+   <ul>
    <li>٨ ريلز جاهزة للنشر في الشهر</li>
    <li>سكريبت وموافقة قبل التنفيذ</li>
    <li>فويس أوفر مصري، وكابشن، ولوجو العيادة</li>
   </ul>
-  <p class="when">السعر ده أرخص من شراء ٨ ريلز واحد واحد.</p>
-  <a class="cta" href="#contact">اطلب الباكدج</a>
+   <p class="when">السعر ده أرخص من شراء ٨ ريلز واحد واحد.</p>
+  </div>
+  <div class="side">
+   <p class="big">٥٠٠ جنيه <s>٨ × ٧٥ = ٦٠٠</s></p>
+   <a class="cta" href="#contact">اطلب الباكدج</a>
+  </div>
  </section>
 
  <h2 class="sec">٣ من الشغل</h2>

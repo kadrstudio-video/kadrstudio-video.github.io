@@ -24,6 +24,14 @@
  .num b{display:block;font-size:19px;color:var(--green);line-height:1.35}
  .num span{font-size:13px;color:var(--muted)}
  .offer{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:14px}
+
+ .offer{display:grid;grid-template-columns:1fr;gap:14px}
+ .offer .meta{min-width:0}
+ .offer .side{display:flex;flex-direction:column;gap:10px}
+ .offer .big{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0}
+ .offer .big s{white-space:nowrap;line-height:1.3}
+ .offer a.cta{margin-top:0;text-align:center}
+ @media(min-width:720px){.offer{grid-template-columns:1fr 290px;align-items:center;column-gap:26px}.offer .side{text-align:center;border-inline-start:1px solid var(--line);padding-inline-start:22px}.offer .tag{grid-column:1/-1}}
  .offer.hot{border:2px solid var(--green)}
  .offer .tag{display:inline-block;background:var(--green);color:#F7F2E7;font-size:12px;border-radius:999px;padding:3px 10px;margin-bottom:8px}
  .offer h2{margin:0 0 6px;font-size:19px;color:var(--green);line-height:1.4}
@@ -49,7 +57,7 @@
  footer .fnav b{display:block;color:var(--green);font-size:14px;margin-bottom:8px}
  footer a{color:var(--green);text-decoration:none;display:inline-block;margin:0 0 6px;margin-inline-end:14px}
  footer .copy{max-width:760px;margin:14px auto 0;font-size:13px}
- @media(max-width:520px){.nums{grid-template-columns:1fr 1fr}.work{grid-template-columns:1fr 1fr}.num b{font-size:17px}}
+ @media(max-width:520px){.nums{grid-template-columns:1fr}.work{grid-template-columns:1fr 1fr}.num b{font-size:18px}}
 </style>
 </head>
 <body>
@@ -68,68 +76,88 @@
  </div>
 
  <section class="offer hot">
-  <span class="tag">Year-end</span>
-  <h2>24 reels for 900 EGP instead of 1,200</h2>
-  <p class="big">900 EGP <s>1,200 EGP</s></p>
-  <ul>
+  <div class="meta">
+   <span class="tag">Year-end</span>
+   <h2>24 reels for 900 EGP instead of 1,200</h2>
+   <ul>
    <li>24 reels a month, ready to post</li>
    <li>Script, edit, captions and your clinic logo</li>
    <li>Monthly posting calendar and a numbers report</li>
   </ul>
-  <p class="when">Runs until December 31, 2026.</p>
-  <a class="cta" href="#contact">Take this offer</a>
+   <p class="when">Runs until December 31, 2026.</p>
+  </div>
+  <div class="side">
+   <p class="big">900 EGP <s>1,200 EGP</s></p>
+   <a class="cta" href="#contact">Take this offer</a>
+  </div>
  </section>
 
  <section class="offer">
-  <span class="tag">48 hours</span>
-  <h2>Free work for 48 hours — first 10 clients, 3 videos each</h2>
-  <p class="big">3 videos, free</p>
-  <ul>
+  <div class="meta">
+   <span class="tag">48 hours</span>
+   <h2>Free work for 48 hours — first 10 clients, 3 videos each</h2>
+   <ul>
    <li>30 videos maximum: 10 clients × 3 videos</li>
    <li>Same level and same length we deliver in paid packages</li>
    <li>One condition: you let us show the work in the gallery</li>
   </ul>
-  <p class="when">Starts December 24, 2026 at 21:00 (EET) and ends December 26, 2026 at 21:00. <span id="cd">Time left: …</span></p>
-  <a class="cta" href="#contact">Claim the 3 videos</a>
+   <p class="when">Starts December 24, 2026 at 21:00 (EET) and ends December 26, 2026 at 21:00. <span id="cd">Time left: …</span></p>
+  </div>
+  <div class="side">
+   <p class="big">3 videos, free</p>
+   <a class="cta" href="#contact">Claim the 3 videos</a>
+  </div>
  </section>
 
  <section class="offer">
-  <span class="tag">Referral</span>
-  <h2>Bring a paying client, get 3 reels free</h2>
-  <p class="big">3 reels, free</p>
-  <ul>
+  <div class="meta">
+   <span class="tag">Referral</span>
+   <h2>Bring a paying client, get 3 reels free</h2>
+   <ul>
    <li>Send us the clinic's name after they agree; we take it from there</li>
    <li>The 3 reels count once the client pays for their first package</li>
    <li>No minimum and no cap on how many referrals</li>
   </ul>
-  <p class="when">Open until the end of December 2026.</p>
-  <a class="cta" href="#contact">Send a referral</a>
+   <p class="when">Open until the end of December 2026.</p>
+  </div>
+  <div class="side">
+   <p class="big">3 reels, free</p>
+   <a class="cta" href="#contact">Send a referral</a>
+  </div>
  </section>
 
  <section class="offer">
-  <span class="tag">Guarantee</span>
-  <h2>Don't like the cut? You don't pay</h2>
-  <p class="big">Full refund</p>
-  <ul>
+  <div class="meta">
+   <span class="tag">Guarantee</span>
+   <h2>Don't like the cut? You don't pay</h2>
+   <ul>
    <li>You see the first version before any commitment</li>
    <li>If you don't like it, we refund what you paid in full</li>
    <li>No questions, no hidden conditions</li>
   </ul>
-  <p class="when">The guarantee covers any package, not one offer.</p>
-  <a class="cta" href="#contact">Start with no risk</a>
+   <p class="when">The guarantee covers any package, not one offer.</p>
+  </div>
+  <div class="side">
+   <p class="big">Full refund</p>
+   <a class="cta" href="#contact">Start with no risk</a>
+  </div>
  </section>
 
  <section class="offer">
-  <span class="tag">Package</span>
-  <h2>8 reels for 500 EGP</h2>
-  <p class="big">500 EGP <s>8 × 75 = 600</s></p>
-  <ul>
+  <div class="meta">
+   <span class="tag">Package</span>
+   <h2>8 reels for 500 EGP</h2>
+   <ul>
    <li>8 reels a month, ready to post</li>
    <li>Script and your approval before we edit</li>
    <li>Egyptian Arabic voice-over, captions, clinic logo</li>
   </ul>
-  <p class="when">Cheaper than buying 8 reels one by one.</p>
-  <a class="cta" href="#contact">Order the package</a>
+   <p class="when">Cheaper than buying 8 reels one by one.</p>
+  </div>
+  <div class="side">
+   <p class="big">500 EGP <s>8 × 75 = 600</s></p>
+   <a class="cta" href="#contact">Order the package</a>
+  </div>
  </section>
 
  <h2 class="sec">Three pieces of work</h2>
