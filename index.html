@@ -732,16 +732,23 @@
  f.addEventListener('submit', function(e){
  e.preventDefault();
  var done = document.getElementById('quickDone');
+ var clinic = document.getElementById('q_clinic').value;
+ var contact = document.getElementById('q_contact').value;
+ var need = document.getElementById('q_need').value;
  var payload = {
- access_key: 'sf_3e58d1412cac1078d4e0749f',
- subject: 'طلب سريع من السايت — ' + (document.getElementById('q_clinic').value || ''),
- 'اسم العيادة': document.getElementById('q_clinic').value,
- 'رقم أو إيميل': document.getElementById('q_contact').value,
- 'محتاج إيه': document.getElementById('q_need').value
+ apiKey: 'sf_3e58d1412cac1078d4e0749f',
+ subject: 'طلب سريع من السايت — ' + clinic,
+ from_name: 'استوديو كادر',
+ name: clinic,
+ email: contact,
+ message: 'طلب سريع: ' + clinic + ' — ' + contact + ' — ' + need,
+ 'اسم العيادة': clinic,
+ 'رقم أو إيميل': contact,
+ 'محتاج إيه': need
  };
- fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload)})
+ fetch('https://api.staticforms.dev/submit', {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload)})
  .then(function(r){ return r.json(); })
- .then(function(){ f.style.display='none'; done.style.display='block'; })
+ .then(function(j){ if(j && j.success){ f.style.display='none'; done.style.display='block'; } else { done.textContent = 'مش راضي يبعت من هنا — ابعت على tarekalzoghby21@gmail.com'; done.style.display='block'; } })
  .catch(function(){ done.textContent = 'مش راضي يبعت من هنا — ابعت على tarekalzoghby21@gmail.com'; done.style.display='block'; });
  });
 })();
