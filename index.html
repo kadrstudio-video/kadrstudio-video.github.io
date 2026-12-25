@@ -572,7 +572,7 @@
  }).join('');
 
  var totalEl = document.getElementById('quoteTotal');
- if(total > 0){ totalEl.textContent = "الإجمالي المبدئي: " + total.toLocaleString('en-US') + " جنيه"; }
+ if(total > 0){ totalEl.textContent = "الإجمالي المبدئي: " + String(total).replace(/[0-9]/g, function(d){ return "٠١٢٣٤٥٦٧٨٩"[+d]; }) + " جنيه"; }
  else { totalEl.textContent = "اختار عدد الفيديوهات وهيبان السعر هنا"; }
  }
 
