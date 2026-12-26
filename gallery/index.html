@@ -62,6 +62,21 @@
 <meta name="twitter:title" content="كل شغلنا: فيديوهات استوديو كادر">
 <meta name="twitter:description" content="كل الفيديوهات اللي استوديو كادر عملها، على صفحة واحدة.">
 <meta name="twitter:image" content="https://kadrstudio-video.github.io/og-image.png">
+<script>
+(function(){
+ try{
+  var q=location.search;
+  if(/[?&](ar|stay|lang=ar)\b/.test(q)) return;
+  var ua=navigator.userAgent||"";
+  if(/bot|crawl|spider|googlebot|bingbot|slurp|baidu|yandex|duckduckbot|facebookexternalhit|embedly|preview|headless/i.test(ua)) return;
+  if(navigator.webdriver) return;
+  var l=(navigator.language||navigator.userLanguage||"").toLowerCase();
+  var ls=(navigator.languages||[]).map(function(x){return (x||"").toLowerCase()});
+  var arabic = l.indexOf("ar")===0 || ls.some(function(x){return x.indexOf("ar")===0});
+  if(!arabic){ location.replace("/en/gallery/"); }
+ }catch(e){}
+})();
+</script>
 </head>
 <body>
 <header>
@@ -70,6 +85,7 @@
  <p>دي مقتطفات من شغلنا: السكريبت والكابشن والمونتاج من الاستوديو، على فوتاج توضيحي.</p>
  <p>كل فيديو هنا، على صفحة واحدة، وكل واحد مكتوب جنبه إيه هو. السكريبت والكابشن والمونتاج من استوديو كادر، على فوتاج توضيحي.</p>
  <span class="count">٢٤ فيديو</span>
+<p style="margin:10px 0 0"><a href="/en/gallery/" style="display:inline-block;border:1px solid rgba(247,242,231,.55);border-radius:999px;padding:5px 14px;font-size:13px;color:#F7F2E7;text-decoration:none">View in English</a></p>
 </header>
 <main class="wrap">
 <p style="margin:14px 0 0"><a href="/offers/" style="display:inline-block;background:#0F3D2E;color:#F7F2E7;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px">شوف العروض الشغالة دلوقتي</a></p>
