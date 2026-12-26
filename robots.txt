@@ -1,4 +1,14 @@
 User-agent: *
 Allow: /
 
+Disallow: /styles/
+Disallow: /unsubscribe/
+Disallow: /products/thanks/
+Disallow: /world/usa/
+Disallow: /world/uk/
+Disallow: /world/uae/
+Disallow: /world/ksa/
+Disallow: /world/emirates/
+Disallow: /world/u-a-e/
+
 Sitemap: https://kadrstudio-video.github.io/sitemap.xml
