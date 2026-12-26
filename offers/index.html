@@ -107,7 +107,7 @@
    <li>نفس المستوى ونفس المدة اللي بنسلّمها في الباقات المدفوعة</li>
    <li>الشرط الوحيد: تنشره على صفحة العيادة وتكتب إنه من استوديو كادر.</li>
   </ul>
-   <p class="when">يبدأ ٢٤ ديسمبر ٢٠٢٦، ٩ مساءً — وينتهي ٢٦ ديسمبر ٢٠٢٦، ٩ مساءً. <span id="cd">باقي: …</span></p>
+   <p class="when">مفتوح لحد ما نقفله إحنا — الحد الوحيد هو أول ١٠ عملاء.</p>
   </div>
   <div class="side">
    <p class="big">ريل واحد مجانًا</p>
@@ -231,17 +231,6 @@
 
 <script>
 (function(){
- var end = new Date('2026-12-26T21:00:00+02:00').getTime();
- var el = document.getElementById('cd');
- function tick(){
-  var left = end - Date.now();
-  if(left <= 0){ el.textContent = 'العرض خلص.'; return; }
-  var h = Math.floor(left/3600000), m = Math.floor(left%3600000/60000);
-  var A='٠١٢٣٤٥٦٧٨٩';
-  var toAr=function(n){return String(n).replace(/[0-9]/g,function(d){return A[+d];});};
-  el.textContent = 'باقي ' + toAr(h) + ' ساعة و' + toAr(m) + ' دقيقة.';
- }
- tick(); setInterval(tick, 60000);
 
  var f = document.getElementById('quickForm');
  if(!f) return;
