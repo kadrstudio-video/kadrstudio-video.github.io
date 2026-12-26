@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://kadrstudio-video.github.io/</loc>
     <lastmod>2026-12-26</lastmod>
@@ -455,6 +456,19 @@
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kadrstudio-video.github.io/samples/paperlab-fever.mp4</loc>
+    <lastmod>2026-12-26</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://kadrstudio-video.github.io/files/samples/poster-implant.jpg</video:thumbnail_loc>
+      <video:title>Paper Lab — vertical reel sample (Kadr Studio)</video:title>
+      <video:description>Vertical reel edited by Kadr Studio for a dental clinic: script, burned-in captions, Egyptian Arabic voice-over. Demo footage.</video:description>
+      <video:content_loc>https://kadrstudio-video.github.io/samples/paperlab-fever.mp4</video:content_loc>
+      <video:player_loc>https://kadrstudio-video.github.io/samples/</video:player_loc>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
   </url>
   <url>
     <loc>https://kadrstudio-video.github.io/samples/</loc>
