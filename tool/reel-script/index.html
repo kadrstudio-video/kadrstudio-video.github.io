@@ -141,7 +141,7 @@
  .copy.ok{background:var(--green);color:#F7F2E7;border-color:var(--green)}
  .part p{margin:0;font-size:17px}
  .part .shot-note{margin:8px 0 0;color:var(--muted);font-size:13px}
- ol.shots{margin:0;padding-inline-start:22px}
+ ol.shots{margin:0;padding-inline-start:22px;list-style-type:arabic-indic}
  ol.shots li{margin:0 0 10px}
  .cap{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;white-space:pre-wrap;font-size:16px}
  .hooks{margin:0;padding:0;list-style:none}
@@ -706,8 +706,9 @@
   h += '<h2>٣ هوكات بديلة</h2>';
   h += '<p class="hint">جرب واحدة منهم مكان الهوك الأساسي، واعمل نسخة تانية من نفس الفيديو.</p>';
   h += '<ul class="hooks">';
+  var AR = ['\u0661','\u0662','\u0663'];
   r.altHooks.forEach(function(x,i){
-   h += '<li><span class="n">' + (i+1) + '</span><span>' + esc(x) + '</span>'
+   h += '<li><span class="n">' + AR[i] + '</span><span>' + esc(x) + '</span>'
       + '<button type="button" class="copy" style="margin-inline-start:auto" data-copy="' + esc(x) + '">انسخ</button></li>';
   });
   h += '</ul>';
