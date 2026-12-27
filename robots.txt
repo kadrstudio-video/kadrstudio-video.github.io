@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+Disallow: /files/
 Disallow: /styles/
 Disallow: /unsubscribe/
 Disallow: /products/thanks/
