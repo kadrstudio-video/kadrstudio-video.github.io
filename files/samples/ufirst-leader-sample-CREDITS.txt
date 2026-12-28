@@ -1,0 +1,17 @@
+Kadr Studio — sample edit for U First Studios
+File: kadr-ufirst-sample-v5.mp4 (1080x1920, 25 fps, 27.76 s, -14 LUFS)
+
+Footage
+  Source: "The Leader" — U First Studios production for client Mr. Hossam Sameh (The Leader in English).
+  Original: 93 s, 1916x1078, published by the client on Instagram: https://www.instagram.com/p/DejXfkIA3-W/
+  Used with the label "Sample edit - not client work" at the start and end of the cut.
+
+Music
+  Track: "Hip-Hop - Hip Hop Beat" by vaitsez
+  Source: Pixabay — https://pixabay.com/music/alternative-hip-hop-hip-hop-hip-hop-beat-635215/
+  Direct file: https://cdn.pixabay.com/download/audio/2026/11/11/audio_4fa3e2381d.mp3
+  License: Pixabay Content License — free for commercial use, no attribution required.
+  Used at -20 dB under the dialogue, ducked, with a fade-out at the end.
+
+Dialogue
+  Original audio from the source video. Light FFT denoise (afftdn), high-pass 90 Hz, no re-recording.
