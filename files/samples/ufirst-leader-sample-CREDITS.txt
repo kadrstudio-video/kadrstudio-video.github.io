@@ -1,5 +1,5 @@
 Kadr Studio — sample edit for U First Studios
-File: kadr-ufirst-sample-v7.mp4 (1080x1920, 25 fps, 27.76 s, -14 LUFS)
+File: kadr-ufirst-sample-v9.mp4 (1080x1920, 25 fps, 27.76 s, -14 LUFS)
 
 Footage
   Source: "The Leader" — U First Studios production for client Mr. Hossam Sameh (The Leader in English).
