@@ -500,8 +500,8 @@
  <label for="email">إيميل التواصل <span class="req">*</span></label>
  <input type="email" id="email" placeholder="name@example.com">
 
- <label for="phone">رقم واتساب للتواصل (اختياري)</label>
- <input type="tel" id="phone" placeholder="لو تحب نرد على واتساب">
+ <label for="phone">رقم الموبايل للتواصل (اختياري)</label>
+ <input type="tel" id="phone" placeholder="لو تحب نرد على الموبايل">
 
  <label for="notes">أي حاجة تانية تحب تقولها</label>
  <textarea id="notes" placeholder="مواعيد العمل، حاجة ممنوعة في المحتوى، منافس بتتابعه..."></textarea>
@@ -674,7 +674,7 @@
  rows.push("تقرير تشخيص: " + (document.getElementById('diag').checked ? "نعم" : "لا"));
  rows.push("");
  rows.push("إيميل التواصل: " + val('email'));
- rows.push("واتساب العيادة: " + (val('phone') || "-"));
+ rows.push("موبايل العيادة: " + (val('phone') || "-"));
  rows.push("ملاحظات: " + (val('notes') || "-"));
  rows.push("");
  rows.push("— مبعوت من فورم استوديو كادر");
@@ -723,7 +723,7 @@
  "الميزانية": radio('budget') || "-",
  "تقرير تشخيص": document.getElementById('diag').checked ? "نعم" : "لا",
  "إيميل التواصل": val('email'),
- "واتساب العيادة": val('phone') || "-",
+ "موبايل العيادة": val('phone') || "-",
  "ملاحظات": val('notes') || "-"
  };
  fetch('https://api.staticforms.dev/submit', {
@@ -748,7 +748,7 @@
  document.getElementById('copyBtn').addEventListener('click', function(){
  var text = subject() + "\n\n" + body();
  var st = document.getElementById('status');
- function done(){ st.textContent = "اتنسخ. الصقه في أي إيميل أو واتساب."; }
+ function done(){ st.textContent = "اتنسخ. الصقه في أي إيميل."; }
  if(navigator.clipboard && navigator.clipboard.writeText){
  navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
  } else { fallback(); }
