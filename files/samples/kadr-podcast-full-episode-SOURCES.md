@@ -1,5 +1,15 @@
 # Sources and licence — "UNIX Curio #14 — Artifacts from Multi-user Systems" (demo edit)
 
+## Attribution as it appears on screen
+
+```
+Source: Hacker Public Radio, episode 4802
+Licensed CC BY-SA. Edit by Kadr Studio.
+Original: https://hackerpublicradio.org/eps/hpr4802
+```
+
+These three lines run as a four-second end card at the end of the film. On every frame of the film and of both vertical clips the shorter credit line "Demo edit of a Creative Commons episode · HPR #4802 · CC BY-SA 4.0 · not client work" stays on screen, placed at the top of the frame so platform interface elements cannot cover it.
+
 This sample is an edit of an existing podcast episode, used here as a demonstration of Kadr Studio's podcast editing. It is not a client commission.
 
 ## Original episode
@@ -17,7 +27,7 @@ This sample is an edit of an existing podcast episode, used here as a demonstrat
 HPR releases its episodes under a **Creative Commons Attribution-ShareAlike** licence; the site states **CC BY-SA 4.0 International**. Commercial use is permitted, with attribution and share-alike.
 
 - Licence deed: https://creativecommons.org/licenses/by-sa/4.0/
-- **Attribution used on the edit:** "HPR #4802 · CC BY-SA 4.0", carried on screen in the lower-left corner of every frame and in the closing frame.
+- **Attribution used on the edit:** "HPR #4802 · CC BY-SA 4.0", carried on screen at the top of every frame, plus the four-second attribution end card listed above.
 - **Share-alike:** this edited version is itself released under CC BY-SA 4.0.
 
 ## What was changed
@@ -35,6 +45,6 @@ No music, no sound effects, no stock footage and no third-party graphics are use
 ## Files
 
 - `kadr-podcast-full-episode-1080p.mp4` — 1920×1080, 25 fps, 18:35.6, H.264/AAC
-- `kadr-podcast-full-episode-mobile.mp4` — 1280×720 version of the same cut, for lighter downloads
+- `kadr-podcast-full-episode-mobile.mp4` — 1280×720 version of the same full cut (18:39.7), including the end card
 - `kadr-podcast-full-episode.srt` — captions for the edited cut
 - `kadr-podcast-full-episode-poster.jpg` — poster frame
