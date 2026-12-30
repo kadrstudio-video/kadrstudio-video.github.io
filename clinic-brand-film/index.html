@@ -161,7 +161,7 @@
  }).then(function(r){ return r.json(); }).then(function(j){
  if(j && j.success){
  form.innerHTML = '<h2 style="color:#0F3D2E;margin:0 0 8px">وصلنا طلبك</h2>' +
- '<
+ '<p style="margin:0 0 8px;font-size:14px">لو ماجالكش رد خلال يوم، ابعت على <a href="mailto:tarekalzoghby21@gmail.com">tarekalzoghby21@gmail.com</a> مباشرة.</p>' +
  '<p style="margin:0">هرد عليك على البريد الإلكتروني اللي كتبته في خلال يوم عمل.</p>';
  } else { fail(); }
  }).catch(fail);
