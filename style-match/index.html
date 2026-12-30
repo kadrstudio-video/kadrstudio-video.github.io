@@ -97,7 +97,8 @@
    <input required id="q_clinic" placeholder="اسم الشغل أو العيادة *">
    <input required id="q_contact" placeholder="رقم موبايل أو إيميل *">
    <input required id="q_need" placeholder="إيه اللي محتاجه *">
-   <button type="submit">ابعت — بنرد في ٢٤ ساعة</button>
+   <input type="text" name="_gotcha" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
+ <button type="submit">ابعت — بنرد في ٢٤ ساعة</button>
   </form>
   <p id="quickDone" style="display:none;margin:10px 0 0;font-weight:700;color:#0F3D2E">وصلنا طلبك، وهنرد في ٢٤ ساعة.</p>
   <p class="consent">لما تبعت الفورم، إنت بتطلب مننا نتواصل معاك على البيانات اللي كتبتها. إزاي بنستخدمها وحقوقك — <a href="/privacy" style="color:#0F3D2E">صفحة الخصوصية</a>.</p>
@@ -151,6 +152,13 @@
    .then(function(j){ if(j && j.success){ f.style.display='none'; done.style.display='block'; } else { done.textContent = 'مش راضي يبعت من هنا — ابعت على tarekalzoghby21@gmail.com'; done.style.display='block'; } })
    .catch(function(){ done.textContent = 'مش راضي يبعت من هنا — ابعت على tarekalzoghby21@gmail.com'; done.style.display='block'; });
  });
+})();
+</script>
+<script>
+(function(){
+function hp(){var h=document.querySelectorAll('input[name="_gotcha"]');for(var i=0;i<h.length;i++){if(h[i].value)return true;}return false;}
+document.addEventListener("submit",function(e){if(hp()){e.preventDefault();e.stopImmediatePropagation();}},true);
+document.addEventListener("click",function(e){if(hp()){e.preventDefault();e.stopImmediatePropagation();}},true);
 })();
 </script>
 </body>

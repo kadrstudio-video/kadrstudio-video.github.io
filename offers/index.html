@@ -66,6 +66,12 @@
 <header>
  <a class="back" href="/">استوديو كادر</a>
  <h1>عروض شغالة دلوقتي — بأرقام مكتوبة وتواريخ حقيقية</h1>
+<div class="kadr-contact" style="max-width:760px;margin:16px auto;padding:14px 16px;border:2px solid #E8C65A;border-radius:14px;background:#FFFDF8;color:#1A1A1A;text-align:center">
+<p style="margin:0 0 8px;font-size:15px;font-weight:800;color:#0F3D2E;line-height:1.6">تحب تعرف السعر أو تبدأ؟ اكتبلنا.</p>
+<p style="margin:0 0 10px;font-size:15px;line-height:1.6">إيميل: <a href="mailto:tarekalzoghby21@gmail.com" dir="ltr" style="color:#0F3D2E;font-weight:700">tarekalzoghby21@gmail.com</a></p>
+<a href="#contact" style="display:inline-block;background:#0F3D2E;color:#FFFDF8;font-weight:800;padding:11px 18px;border-radius:12px;text-decoration:none;font-size:15px">ابعت طلب سعر مكتوب</a>
+</div>
+
  <p>كل عرض هنا له شرط واحد مكتوب. مفيش شرط مخفي، ومفيش سعر بيتغير في المكالمة.</p>
 </header>
 
@@ -243,7 +249,8 @@
    <input required id="q_clinic" placeholder="اسم العيادة *">
    <input required id="q_contact" placeholder="رقم موبايل أو إيميل *">
    <input required id="q_need" placeholder="العرض اللي عايزه *">
-   <button type="submit">ابعت — بنرد في ٢٤ ساعة</button>
+   <input type="text" name="_gotcha" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
+ <button type="submit">ابعت — بنرد في ٢٤ ساعة</button>
   </form>
   <p id="quickDone" style="display:none;margin:10px 0 0;font-weight:700;color:#0F3D2E">وصلنا طلبك، وهنرد في ٢٤ ساعة.</p>
   <p class="fine">لما تبعت الفورم، إنت بتطلب مننا نتواصل معاك على البيانات اللي كتبتها. <a href="/privacy">الخصوصية</a>.</p>
@@ -291,6 +298,13 @@
    .then(function(j){ if(j && j.success){ f.style.display='none'; done.style.display='block'; } else { done.textContent = 'مش راضي يبعت من هنا — ابعت على tarekalzoghby21@gmail.com'; done.style.display='block'; } })
    .catch(function(){ done.textContent = 'مش راضي يبعت من هنا — ابعت على tarekalzoghby21@gmail.com'; done.style.display='block'; });
  });
+})();
+</script>
+<script>
+(function(){
+function hp(){var h=document.querySelectorAll('input[name="_gotcha"]');for(var i=0;i<h.length;i++){if(h[i].value)return true;}return false;}
+document.addEventListener("submit",function(e){if(hp()){e.preventDefault();e.stopImmediatePropagation();}},true);
+document.addEventListener("click",function(e){if(hp()){e.preventDefault();e.stopImmediatePropagation();}},true);
 })();
 </script>
 </body>

@@ -129,6 +129,7 @@
  <input id="f-email" name="email" type="email" required>
  <label for="f-need">إيه اللي محتاجه</label>
  <textarea id="f-need" name="need" required></textarea>
+ <input type="text" name="_gotcha" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
  <button type="submit" id="f-btn">ابعت الطلب</button>
  <p style="font-size:13px;color:#5C615C;margin:8px 0 0">لما تبعت الفورم، إنت بتطلب مننا نتواصل معاك على البيانات اللي كتبتها. إزاي بنستخدمها وحقوقك — <a href="/privacy" style="color:#0F3D2E">صفحة الخصوصية</a>.</p>
  <p class="status" id="f-status"></p>
@@ -201,5 +202,12 @@
  </div>
  <div class="copy">استوديو كادر — فيديو قصير يتبني من 20 دقيقة تصوير بالموبايل.</div>
 </footer>
+<script>
+(function(){
+function hp(){var h=document.querySelectorAll('input[name="_gotcha"]');for(var i=0;i<h.length;i++){if(h[i].value)return true;}return false;}
+document.addEventListener("submit",function(e){if(hp()){e.preventDefault();e.stopImmediatePropagation();}},true);
+document.addEventListener("click",function(e){if(hp()){e.preventDefault();e.stopImmediatePropagation();}},true);
+})();
+</script>
 </body>
 </html>
