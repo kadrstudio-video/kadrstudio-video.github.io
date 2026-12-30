@@ -20,12 +20,12 @@ choices for Unix Curios have focused
 
 5
 00:00:23,179 --> 00:00:26,548
-heavily on utility specified by POSIX.
+heavily on utilities specified by POSIX.
 
 6
 00:00:26,598 --> 00:00:32,148
 The only real exceptions to that were,
-Shaw, featured in Unix
+shar, featured in Unix
 
 7
 00:00:32,198 --> 00:00:36,408
@@ -34,7 +34,7 @@ episode
 
 8
 00:00:37,598 --> 00:00:42,828
-4-5-8-7, and some of the compression
+HPR-4587, and some of the compression
 utilities from Unix Curio number
 
 9
@@ -537,8 +537,8 @@ such
 
 115
 00:08:44,398 --> 00:08:51,094
-as Gmail and Microsoft Outlook have direct
-ly incorporated similar functionality.
+as Gmail and Microsoft Outlook have
+directly incorporated similar functionality.
 
 116
 00:08:51,373 --> 00:08:55,848
@@ -705,8 +705,8 @@ released in late 1980.
 
 150
 00:11:35,304 --> 00:11:39,855
-More options have been added to implementa
-tions of last over the years, but it
+More options have been added to
+implementations of last over the years, but it
 
 151
 00:11:39,905 --> 00:11:42,605
