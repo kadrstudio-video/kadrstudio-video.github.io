@@ -24,7 +24,7 @@ HPR releases its episodes under a **Creative Commons Attribution-ShareAlike** li
 
 - Trimmed the HPR host announcement at the head (first 40.6 s) and the credits at the tail (from 21:53.6), leaving 18:35.6 of programme.
 - Removed 134 pauses and false starts, plus repeated sentences.
-- Audio cleanup: broadband noise reduction, 80 Hz high-pass, 15 kHz low-pass, light EQ (−1.5 dB at 250 Hz, +2.5 dB at 3.2 kHz, +1.0 dB at 7.5 kHz), limiter, and level matching to **−16.3 LUFS** integrated (LRA 3.1, true peak −1.3 dBTP).
+- Audio cleanup: broadband noise reduction, 80 Hz high-pass, 15 kHz low-pass, light EQ (−1.5 dB at 250 Hz, +2.5 dB at 3.2 kHz, +1.0 dB at 7.5 kHz), limiter, and level matching to **−16.3 LUFS** integrated (LRA 3.1). Measured on the exported MP4 itself: peak −3.9 dBFS, so the file as delivered has roughly 3.9 dB of headroom below full scale.
 - Captions: rebuilt from the official transcript and word-level timings, re-timed to the edited audio; 242 cues, two lines maximum, ≤ 42 characters per line, ≤ 20 characters per second.
 - Graphics, chapter cards, pull quotes, waveform strip and cover card were all generated for this edit.
 
@@ -35,6 +35,6 @@ No music, no sound effects, no stock footage and no third-party graphics are use
 ## Files
 
 - `kadr-podcast-full-episode-1080p.mp4` — 1920×1080, 25 fps, 18:35.6, H.264/AAC
-- `kadr-podcast-full-episode-mobile.mp4` — 640×360 version of the same cut
+- `kadr-podcast-full-episode-mobile.mp4` — 1280×720 version of the same cut, for lighter downloads
 - `kadr-podcast-full-episode.srt` — captions for the edited cut
 - `kadr-podcast-full-episode-poster.jpg` — poster frame
