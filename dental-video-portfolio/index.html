@@ -147,6 +147,7 @@
  }).then(function(r){ return r.json(); }).then(function(j){
  if(j && j.success){
  form.innerHTML = '<h2 style="color:#0F3D2E;margin:0 0 8px">وصلنا طلبك</h2>' +
+ '<
  '<p style="margin:0">هرد عليك على البريد الإلكتروني اللي كتبته في خلال يوم عمل.</p>';
  } else { fail(); }
  }).catch(fail);
