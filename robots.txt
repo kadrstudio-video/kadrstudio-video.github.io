@@ -13,3 +13,4 @@ Disallow: /world/emirates/
 Disallow: /world/u-a-e/
 
 Sitemap: https://kadrstudio-video.github.io/sitemap.xml
+Sitemap: https://kadrstudio-video.github.io/sitemap-world.xml
