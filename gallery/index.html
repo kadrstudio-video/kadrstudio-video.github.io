@@ -25,7 +25,6 @@
  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
 .topic-h{grid-column:1/-1;font-size:19px;color:var(--green);margin:0 0 2px;padding-bottom:8px;border-bottom:1px solid var(--line)}
 .topic-h.sep{margin-top:26px}
-.topic-h:first-child + .item{grid-column:1/-1;justify-self:center;width:min(420px,100%)}
 @media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media (max-width:560px){.grid{grid-template-columns:1fr;gap:18px}}
  .item{margin:0}
@@ -98,7 +97,7 @@
 
  <div class="grid">
  <h2 class="topic-h">ابدأ من هنا — ٢٠ ثانية</h2>
-<figure class="item">
+<figure class="item" style="grid-column:1/-1;justify-self:center;width:min(420px,100%)">
  <video controls playsinline preload="metadata" poster="/files/gallery/kadr-teaser-20s.jpg" width="720" height="1280">
  <source src="/files/gallery/kadr-teaser-20s.mp4" type="video/mp4">
  </video>
