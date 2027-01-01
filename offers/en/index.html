@@ -83,23 +83,23 @@
  <div class="num"><b>Two revision rounds</b><span>on every reel</span></div>
  </div>
 
- <p style="margin:12px 0 0;font-size:15px;opacity:.85"><b>Editing from your own footage:</b> 48 hours for a batch of up to 8 reels.<br><b>Free first reel (script + editing، you film on your phone):</b> 48 hours.</p>
+ <p style="margin:12px 0 0;font-size:15px;opacity:.85"><b>Editing from your own footage:</b> 48 hours for a batch of up to 8 reels.<br><b>Free first reel (script + editing, you film on your phone):</b> 48 hours.</p>
 
  <p style="margin:12px 0 0;font-size:15px;opacity:.9">Voice-over is synthesised (TTS). A human narrator can be arranged.</p>
  <section style="margin-top:16px">
- <img src="/files/offers-card-en.png" alt="Kadr Studio year-end offers: a free reel for the first 10 clients, $8 per reel, $60 for 8 reels, ask for a quote on 16 or 24" style="width:100%;height:auto;border-radius:16px;display:block;border:1px solid var(--line)">
+ <img src="/files/offers-card-en.png" alt="Kadr Studio offers: a free reel for the first 10 clients, $8 per reel, $60 for 8 reels, ask for a quote on 16 or 24" style="width:100%;height:auto;border-radius:16px;display:block;border:1px solid var(--line)">
  </section>
 
  <section class="offer hot">
  <div class="meta">
- <span class="tag">Year-end</span>
- <h2>24 reels a month، ask for a quote</h2>
+ <span class="tag">Offer</span>
+ <h2>24 reels a month, ask for a quote</h2>
  <ul>
  <li>24 reels a month, ready to post</li>
  <li>Script, edit, captions and your clinic logo</li>
  <li>Monthly posting calendar and a numbers report</li>
  </ul>
- <p class="when">Runs until December 31, 2026.</p>
+ <p class="when">For the first 10 practices.</p>
  </div>
  <div class="side">
  <p class="big">Ask for a quote</p>
@@ -110,14 +110,14 @@
  <section class="offer">
  <div class="meta">
  <span class="tag">Free reel</span>
- <h2>One free reel per client، first 10 clients</h2>
+ <h2>One free reel per client, first 10 clients</h2>
  <ul>
  <li>10 reels maximum: 10 clients × 1 reel</li>
  <li>Delivery: 48 hours from receiving the footage and approving the script</li>
  <li>Same level and same length we deliver in paid packages</li>
  <li>One condition: you let us show the work in the gallery</li>
  </ul>
- <p class="when">Open until we close it، the only limit is the first 10 clients.</p>
+ <p class="when">Open until we close it. The only limit is the first 10 clients.</p>
  </div>
  <div class="side">
  <p class="big">One reel, free</p>
@@ -134,7 +134,7 @@
  <li>The 3 reels count once the client pays for their first package</li>
  <li>No minimum and no cap on how many referrals</li>
  </ul>
- <p class="when">Open until the end of December 2026.</p>
+ <p class="when">Always open.</p>
  </div>
  <div class="side">
  <p class="big">3 reels, free</p>
@@ -179,7 +179,7 @@
  <section class="offer">
  <div class="meta">
  <span class="tag">Package</span>
- <h2>16 reels a month، ask for a quote</h2>
+ <h2>16 reels a month, ask for a quote</h2>
  <ul>
  <li>16 reels a month, ready to post</li>
  <li>Monthly posting calendar and a numbers report</li>
@@ -267,7 +267,7 @@
  <a href="/style-match/en/">Style match</a>
  <a href="/offers/" hreflang="ar" lang="ar">العربية</a>
  </div>
- <div class="copy">Kadr Studio، short video for dental clinics. All prices in Egyptian pounds.</div>
+ <div class="copy">Kadr Studio, short video for dental clinics. All prices in Egyptian pounds.</div>
 </footer>
 
 <script>
@@ -283,19 +283,19 @@
  var need = document.getElementById('q_need').value;
  var payload = {
  apiKey: 'sf_3e58d1412cac1078d4e0749f',
- subject: 'Offer page (EN)، ' + clinic,
+ subject: 'Offer page (EN), ' + clinic,
  from_name: 'Kadr Studio',
  name: clinic,
  email: contact,
- message: 'Offer request: ' + clinic + '، ' + contact + '، ' + need,
+ message: 'Offer request: ' + clinic + ', ' + contact + ', ' + need,
  'Clinic': clinic,
  'Contact': contact,
  'Offer': need
  };
  fetch('https://api.staticforms.dev/submit', {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload)})
 .then(function(r){ return r.json(); })
-.then(function(j){ if(j && j.success){ f.style.display='none'; done.style.display='block'; } else { done.textContent = 'Could not send from here، email tarekalzoghby21@gmail.com'; done.style.display='block'; } })
-.catch(function(){ done.textContent = 'Could not send from here، email tarekalzoghby21@gmail.com'; done.style.display='block'; });
+.then(function(j){ if(j && j.success){ f.style.display='none'; done.style.display='block'; } else { done.textContent = 'Could not send from here, email tarekalzoghby21@gmail.com'; done.style.display='block'; } })
+.catch(function(){ done.textContent = 'Could not send from here, email tarekalzoghby21@gmail.com'; done.style.display='block'; });
  });
 })();
 </script>
