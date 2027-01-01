@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://kadrstudio-video.github.io/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/ar/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/assessment/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/beauty-clinic-video/</loc><lastmod>2026-12-31</lastmod></url>
@@ -45,6 +46,7 @@
   <url><loc>https://kadrstudio-video.github.io/en/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/en/gallery/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/en/podcast-editing/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/en/retainer/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/en/samples/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/en/studio/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/es/</loc><lastmod>2026-12-31</lastmod></url>
@@ -76,6 +78,7 @@
   <url><loc>https://kadrstudio-video.github.io/reels-editing/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/referral/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/restaurant-video/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/retainer/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/ru/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/salon-video/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/samples/</loc><lastmod>2026-12-31</lastmod></url>
@@ -94,5 +97,14 @@
   <url><loc>https://kadrstudio-video.github.io/white-label/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/work/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/world/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/australia/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/canada/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/germany/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/kuwait/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/qatar/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/saudi-arabia/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/united-arab-emirates/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/united-kingdom/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kadrstudio-video.github.io/world/united-states/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://kadrstudio-video.github.io/zh/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
